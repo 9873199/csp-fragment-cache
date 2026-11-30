@@ -1,0 +1,5 @@
+Two requests have distinct nonces: True
+First body matches its response header: True
+Second body matches its response header: True
+Full HTML and nonce values are intentionally not printed
+Fresh rendering: PASS

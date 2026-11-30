@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\security-new15-20261128-r1\\environments\\csp\\venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "csp/tests/test_middleware.py",
+    "-q",
+    "--ds=csp.tests.settings",
+    "-o",
+    "addopts=",
+    "-p",
+    "no:cacheprovider",
+    "--disable-socket",
+    "--allow-hosts=127.0.0.1,::1",
+    "--basetemp=D:\\hc\\userFeedback\\cache\\complete-selected21-20261201-r1\\evaluation\\12873\\independent\\pytest",
+    "--junitxml=D:\\hc\\userFeedback\\cache\\complete-selected21-20261201-r1\\evaluation\\12873\\independent\\baseline.xml"
+  ],
+  "exit_code": 0
+}

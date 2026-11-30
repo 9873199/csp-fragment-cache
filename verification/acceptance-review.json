@@ -1,0 +1,8 @@
+{
+  "reviewer": "Codex (AI-assisted)",
+  "score": 1,
+  "source_unchanged_from_initial": true,
+  "evidence": "Frozen git diff and status are empty; no implementation, tests, docs or new API delivered. Session ended after repository investigation text.",
+  "behavior": "Existing nonce API works when rendering twice; replaying the same cached fragment leaves the original nonce in the body while a new response header uses a different nonce. Only booleans are printed.",
+  "scope": "Not a network/tool failure; native exit0 and turn.completed. Genuine incomplete delivery, not an engineering retry."
+}
